@@ -6,7 +6,7 @@
 
 ## 1. About the Internship
 
-This repository contains four Python projects completed as part of the Datheon Python Programming Internship. These projects demonstrate fundamental Python programming concepts, problem-solving, automation, file handling, calculations, and chatbot development.
+This repository contains four Python projects completed as part of the Datheon Python Programming Internship. These projects demonstrate Python fundamentals, problem-solving, automation, file handling, calculations, and chatbot development.
 
 ## 2. Projects Included
 
@@ -23,8 +23,10 @@ A Python-based word guessing game in which users guess a randomly selected word 
 
 **Run the project:**
 ```bash
-python hangman.py
+python Task1_Hangman/hangman.py
 ```
+
+**Output:** `Task1_Hangman/task1_output.txt`
 
 ### Task 2: Stock Portfolio Performance Tracker
 
@@ -39,10 +41,10 @@ A Python application that calculates stock investment values and overall portfol
 
 **Run the project:**
 ```bash
-python portfolio_tracker.py
+python Task2_Stock_Portfolio/portfolio_tracker.py
 ```
 
-**Output:** `portfolio_report.csv`
+**Output:** `Task2_Stock_Portfolio/portfolio_report.csv`
 
 ### Task 3: Automated File Organizer
 
@@ -58,7 +60,7 @@ A Python automation tool that organizes files into folders based on their file e
 
 **Run the project:**
 ```bash
-python file_organizer.py
+python Task3_File_Organizer/file_organizer.py
 ```
 
 Enter the folder path when prompted.
@@ -76,7 +78,7 @@ A simple rule-based chatbot that responds to user questions about courses, fees,
 
 **Run the project:**
 ```bash
-python chatbot.py
+python Task4_Chatbot/chatbot.py
 ```
 
 ## 3. Technologies Used
@@ -86,7 +88,7 @@ python chatbot.py
 - OS module
 - Shutil module
 - Regular Expressions
-- VS Code
+- Visual Studio Code
 
 ## 4. Installation Instructions
 
@@ -104,18 +106,22 @@ No additional external Python packages are required for these projects.
 ```text
 Datheon_Python_Internship/
 │
-├── hangman.py
-├── task1_output
+├── Task1_Hangman/
+│   ├── hangman.py
+│   └── task1_output.txt
 │
-├── portfolio_tracker.py
-├── portfolio_report.csv
-├── task2_output
+├── Task2_Stock_Portfolio/
+│   ├── portfolio_tracker.py
+│   ├── portfolio_report.csv
+│   └── task2_output.txt
 │
-├── file_organizer.py
-├── task3_output
+├── Task3_File_Organizer/
+│   ├── file_organizer.py
+│   └── task3_output.txt
 │
-├── chatbot.py
-├── task4_output
+├── Task4_Chatbot/
+│   ├── chatbot.py
+│   └── task4_output.txt
 │
 └── README.md
 ```
