@@ -1,4 +1,3 @@
-
 import random
 
 # Words for the game
